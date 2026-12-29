@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Nanorods: rod-shaped gold nanoparticles (typically 10–50 nm wide, aspect ratio 2–5) with transverse and longitudinal surface plasmon resonance modes</title>
+<defs>
+<linearGradient id="au" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FEF3C7"/><stop offset="0.35" stop-color="#FCD34D"/><stop offset="0.75" stop-color="#D97706"/><stop offset="1" stop-color="#92400E"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FDE68A" stop-opacity="0.7"/><stop offset="1" stop-color="#FDE68A" stop-opacity="0"/></radialGradient>
+</defs>
+<!-- main rod with plasmon field -->
+<ellipse cx="256" cy="200" rx="200" ry="80" fill="url(#glow)"/>
+<rect x="96" y="160" width="320" height="80" rx="40" fill="url(#au)" stroke="#78350F" stroke-width="3"/>
+<path d="M130 176h250" stroke="#FFFBEB" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+<!-- scattered rods -->
+<g stroke="#78350F" stroke-width="2.5">
+<rect x="60" y="320" width="150" height="40" rx="20" fill="url(#au)" transform="rotate(-20 135 340)"/>
+<rect x="250" y="300" width="120" height="36" rx="18" fill="url(#au)" transform="rotate(25 310 318)"/>
+<rect x="350" y="380" width="130" height="38" rx="19" fill="url(#au)" transform="rotate(-8 415 399)"/>
+<rect x="150" y="410" width="100" height="34" rx="17" fill="url(#au)" transform="rotate(12 200 427)"/>
+</g>
+<!-- dimension annotations -->
+<g stroke="#334155" stroke-width="2" fill="#334155">
+<path d="M96 120h320"/><path d="M96 112v16M416 112v16"/>
+<path d="M448 160v80"/><path d="M440 160h16M440 240h16"/>
+</g>
+<!-- plasmon arrows -->
+<g stroke="#2563EB" stroke-width="3" fill="#2563EB">
+<path d="M186 200h120"/><path d="M306 192l14 8-14 8z" stroke="none"/><path d="M186 192l-14 8 14 8z" stroke="none"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">
+<text x="256" y="106">length (L) ≈ 40–100 nm</text>
+<text x="470" y="204" text-anchor="start" transform="rotate(90 470 204)">width ≈ 10–25 nm</text>
+<text x="256" y="276" fill="#1D4ED8">longitudinal plasmon (NIR)</text>
+<text x="256" y="490" font-size="15" font-weight="800">Gold nanorods · aspect ratio L/W ≈ 2–5</text>
+</g>
+</svg>
