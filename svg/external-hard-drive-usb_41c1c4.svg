@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>External hard drive and USB flash drive: portable data storage devices with a cable</title>
+<defs>
+<linearGradient id="external-hard-drive-usb-dark" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#64748B"/><stop offset="1" stop-color="#334155"/></linearGradient>
+<linearGradient id="external-hard-drive-usb-blue" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#BFDBFE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<linearGradient id="external-hard-drive-usb-steel" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#E2E8F0"/><stop offset="1" stop-color="#94A3B8"/></linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect x="60" y="120" width="240" height="300" rx="28" fill="url(#external-hard-drive-usb-dark)" stroke="#334155" stroke-width="3.5"/><rect x="80" y="140" width="200" height="260" rx="18" fill="url(#external-hard-drive-usb-steel)" stroke="#334155" stroke-width="2.5"/><circle cx="180" cy="250" r="64" fill="#E2E8F0" stroke="#334155" stroke-width="3"/><circle cx="180" cy="250" r="14" fill="#94A3B8" stroke="#334155" stroke-width="3"/><path d="M180 250L236 196" stroke="#334155" stroke-width="7"/><circle cx="180" cy="372" r="7" fill="#22C55E" stroke="#334155" stroke-width="1.5"/><path d="M180 420C180 470 300 470 320 430" fill="none" stroke="#334155" stroke-width="7"/><g transform="rotate(-30 390 280)"><rect x="350" y="200" width="80" height="150" rx="14" fill="url(#external-hard-drive-usb-blue)" stroke="#334155" stroke-width="3.5"/><rect x="365" y="146" width="50" height="58" rx="4" fill="url(#external-hard-drive-usb-steel)" stroke="#334155" stroke-width="3"/><rect x="375" y="160" width="10" height="10" fill="#334155"/><rect x="395" y="160" width="10" height="10" fill="#334155"/><circle cx="390" cy="330" r="7" fill="#F8FAFC" stroke="#334155" stroke-width="2.5"/></g>
+</g>
+</svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Container: an application packaged with its dependencies, running in isolation on a shared OS kernel</title>
+<g id="art" transform="translate(-64.0 -102.8) scale(1.250)"><g id="container"><rect x="96" y="170" width="320" height="170" rx="6" fill="#DCE6F8" stroke="#2B2F3A" stroke-width="3.5" stroke-linejoin="round"/><path d="M176 178 L176 332" fill="none" stroke="#B0B8C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M256 178 L256 332" fill="none" stroke="#B0B8C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M336 178 L336 332" fill="none" stroke="#B0B8C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g id="labels"><text x="256" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2B2F3A">container</text></g></g>
+</svg>

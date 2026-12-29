@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>DNA hybridization: two complementary single-stranded DNA molecules anneal through A–T and G–C base pairing to form a double-stranded DNA duplex</title>
+<g font-family="Inter,Arial,sans-serif" font-weight="700" font-size="13" text-anchor="middle">
+<!-- single strands -->
+<path d="M40 70h170" stroke="#2F6DB5" stroke-width="6" stroke-linecap="round"/>
+<path d="M40 150h170" stroke="#D14D6A" stroke-width="6" stroke-linecap="round"/>
+<g id="top">
+<rect x="48" y="74" width="18" height="30" rx="4" fill="#F2C14E"/><rect x="80" y="74" width="18" height="30" rx="4" fill="#5FB37A"/>
+<rect x="112" y="74" width="18" height="30" rx="4" fill="#E7684F"/><rect x="144" y="74" width="18" height="30" rx="4" fill="#6EA8E8"/>
+<rect x="176" y="74" width="18" height="30" rx="4" fill="#F2C14E"/>
+</g>
+<rect x="48" y="116" width="18" height="30" rx="4" fill="#E7684F"/><rect x="80" y="116" width="18" height="30" rx="4" fill="#6EA8E8"/>
+<rect x="112" y="116" width="18" height="30" rx="4" fill="#F2C14E"/><rect x="144" y="116" width="18" height="30" rx="4" fill="#5FB37A"/>
+<rect x="176" y="116" width="18" height="30" rx="4" fill="#E7684F"/>
+<g fill="#1E293B"><text x="57" y="95">A</text><text x="89" y="95">G</text><text x="121" y="95">T</text><text x="153" y="95">C</text><text x="185" y="95">A</text>
+<text x="57" y="137">T</text><text x="89" y="137">C</text><text x="121" y="137">A</text><text x="153" y="137">G</text><text x="185" y="137">T</text></g>
+<text x="125" y="54" fill="#2F6DB5" font-size="14">5′ single strand 3′</text>
+<text x="125" y="178" fill="#D14D6A" font-size="14">3′ complementary strand 5′</text>
+</g>
+<!-- arrow -->
+<path d="M232 110h44" stroke="#334155" stroke-width="4" stroke-linecap="round"/><path d="M272 98l16 12-16 12z" fill="#334155"/>
+<text x="260" y="88" font-family="Inter,Arial,sans-serif" font-size="12" fill="#64748B" text-anchor="middle">anneal</text>
+<!-- duplex helix -->
+<g transform="translate(300 30)">
+<path d="M20 0 C120 40 120 90 20 130 C-80 170 -80 220 20 260 C120 300 120 350 20 390 C-80 430 -40 450 20 452" fill="none" stroke="#2F6DB5" stroke-width="7" stroke-linecap="round" transform="translate(80 0)"/>
+<path d="M20 0 C-80 40 -80 90 20 130 C120 170 120 220 20 260 C-80 300 -80 350 20 390 C120 430 80 450 20 452" fill="none" stroke="#D14D6A" stroke-width="7" stroke-linecap="round" transform="translate(80 0)"/>
+<g stroke-width="7" stroke-linecap="round">
+<path d="M42 30h116" stroke="#F2C14E"/><path d="M28 62h144" stroke="#5FB37A"/><path d="M42 96h116" stroke="#E7684F"/>
+<path d="M42 164h116" stroke="#6EA8E8"/><path d="M28 196h144" stroke="#F2C14E"/><path d="M42 228h116" stroke="#5FB37A"/>
+<path d="M42 292h116" stroke="#E7684F"/><path d="M28 324h144" stroke="#6EA8E8"/><path d="M42 358h116" stroke="#F2C14E"/>
+<path d="M50 420h100" stroke="#5FB37A"/>
+</g>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="13" fill="#334155">
+<rect x="34" y="240" width="200" height="120" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="52" y="268" font-weight="700">Base pairing</text>
+<rect x="52" y="282" width="14" height="14" rx="3" fill="#F2C14E"/><text x="74" y="294">A – T</text><rect x="122" y="282" width="14" height="14" rx="3" fill="#E7684F"/><text x="144" y="294">(2 H-bonds)</text>
+<rect x="52" y="312" width="14" height="14" rx="3" fill="#5FB37A"/><text x="74" y="324">G – C</text><rect x="122" y="312" width="14" height="14" rx="3" fill="#6EA8E8"/><text x="144" y="324">(3 H-bonds)</text>
+<text x="52" y="348" fill="#64748B" font-size="12">antiparallel strands</text>
+</g>
+<text x="380" y="500" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#334155" text-anchor="middle">double-stranded DNA</text>
+</svg>

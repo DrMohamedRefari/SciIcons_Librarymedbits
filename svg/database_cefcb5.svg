@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Database: stacked cylinder of storage disks representing a database of records</title>
+<defs>
+<linearGradient id="database-blue" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#BFDBFE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<linearGradient id="database-cloud" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DBEAFE"/></linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M106 310V390A150 46 0 0 0 406 390V310" fill="url(#database-blue)" stroke="#334155" stroke-width="3.5"/><ellipse cx="256" cy="310" rx="150" ry="46" fill="url(#database-cloud)" stroke="#334155" stroke-width="3.5"/><circle cx="356" cy="372" r="7" fill="#22C55E" stroke="#334155" stroke-width="1.5"/><path d="M146 370h70" stroke="#1E3A8A" stroke-width="6" opacity="0.5"/><path d="M106 210V290A150 46 0 0 0 406 290V210" fill="url(#database-blue)" stroke="#334155" stroke-width="3.5"/><ellipse cx="256" cy="210" rx="150" ry="46" fill="url(#database-cloud)" stroke="#334155" stroke-width="3.5"/><circle cx="356" cy="272" r="7" fill="#22C55E" stroke="#334155" stroke-width="1.5"/><path d="M146 270h70" stroke="#1E3A8A" stroke-width="6" opacity="0.5"/><path d="M106 110V190A150 46 0 0 0 406 190V110" fill="url(#database-blue)" stroke="#334155" stroke-width="3.5"/><ellipse cx="256" cy="110" rx="150" ry="46" fill="url(#database-cloud)" stroke="#334155" stroke-width="3.5"/><circle cx="356" cy="172" r="7" fill="#22C55E" stroke="#334155" stroke-width="1.5"/><path d="M146 170h70" stroke="#1E3A8A" stroke-width="6" opacity="0.5"/>
+</g>
+</svg>

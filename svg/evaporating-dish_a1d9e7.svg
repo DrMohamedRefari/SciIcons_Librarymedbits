@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56 -10 120 50" width="120" height="50">
+<title>Evaporating dish</title>
+<desc>Sciicons Chemistry Labware Pack 2 (compatible with pack 1). Connectable: 1 unit = 1 mm, one stroke weight (1.6). Ground-glass joints follow standard taper 24/29 and 14/23. Each joint is a group id="joint-..." with data-joint (size), data-gender (female socket / male cone / barb), data-cx/data-cy (anchor: socket mouth or cone shoulder) and data-facing (opening direction, degrees clockwise from up). To connect, place a male anchor on a female anchor of the same size with opposite facing.</desc>
+<g id="evaporating-dish"><g id="body-outline"><path d="M-50 0 Q-48 30 -14 34 L14 34 Q48 30 50 0 L58 -4 L48 -2 L-50 -2 Z" fill="#2F3B48" stroke="#2F3B48" stroke-width="3.2" stroke-linejoin="round"/></g><g id="body"><path d="M-50 0 Q-48 30 -14 34 L14 34 Q48 30 50 0 L58 -4 L48 -2 L-50 -2 Z" fill="#FBFAF6"/></g><path id="residue" d="M-30 25 Q0 33 30 25 Q16 32.4 0 32.4 Q-16 32.4 -30 25 Z" fill="#E7DCC4"/><path d="M-40 6 Q-34 22 -16 26" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/><g id="joints"></g></g>
+</svg>
