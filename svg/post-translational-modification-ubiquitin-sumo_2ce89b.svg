@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Post-translational modification: target protein modified on lysine (K) residues by monoubiquitination, a K48-linked polyubiquitin chain and SUMOylation, attached via isopeptide bonds</title>
+<defs>
+<radialGradient id="prot" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#E0E7FF"/><stop offset="1" stop-color="#A5B4FC"/></radialGradient>
+<radialGradient id="ub" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F59E0B"/></radialGradient>
+<radialGradient id="su" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stop-color="#BBF7D0"/><stop offset="1" stop-color="#22C55E"/></radialGradient>
+</defs>
+<!-- target protein -->
+<path d="M150 300c-30-40-10-110 50-122 40-50 130-40 150 20 50 10 70 80 30 116 0 50-70 76-110 50-50 30-130 10-120-64z" fill="url(#prot)" stroke="#334155" stroke-width="3.5"/>
+<text x="250" y="300" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#3730A3" text-anchor="middle">target protein</text>
+<!-- lysines -->
+<g font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" text-anchor="middle">
+<circle cx="190" cy="186" r="12" fill="#fff" stroke="#3730A3" stroke-width="2.5"/><text x="190" y="190" fill="#3730A3">K</text>
+<circle cx="372" cy="222" r="12" fill="#fff" stroke="#3730A3" stroke-width="2.5"/><text x="372" y="226" fill="#3730A3">K</text>
+<circle cx="236" cy="372" r="12" fill="#fff" stroke="#3730A3" stroke-width="2.5"/><text x="236" y="376" fill="#3730A3">K</text>
+</g>
+<!-- polyubiquitin chain (K48-linked) from top-left lysine -->
+<g stroke="#334155" stroke-width="3">
+<path d="M182 176 L160 140 M150 112 L128 84 M114 60 L96 34" stroke="#B45309" stroke-width="3"/>
+<circle cx="156" cy="128" r="20" fill="url(#ub)"/><circle cx="124" cy="78" r="20" fill="url(#ub)"/><circle cx="96" cy="30" r="20" fill="url(#ub)" transform="translate(4 6)"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" fill="#78350F" text-anchor="middle"><text x="156" y="132">Ub</text><text x="124" y="82">Ub</text><text x="100" y="40">Ub</text></g>
+<!-- monoubiquitin on right lysine -->
+<path d="M384 214 L420 190" stroke="#B45309" stroke-width="3"/>
+<circle cx="438" cy="178" r="22" fill="url(#ub)" stroke="#334155" stroke-width="3"/>
+<text x="438" y="182" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" fill="#78350F" text-anchor="middle">Ub</text>
+<!-- SUMO on bottom lysine -->
+<path d="M230 384 L210 420" stroke="#15803D" stroke-width="3"/>
+<path d="M176 436c0-18 18-30 36-28 20 2 34 16 30 34-2 18-22 28-40 24-16-4-26-14-26-30z" fill="url(#su)" stroke="#334155" stroke-width="3"/>
+<text x="208" y="444" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="800" fill="#14532D" text-anchor="middle">SUMO</text>
+<g font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#334155">
+<text x="186" y="52">polyubiquitin chain</text><text x="186" y="68" font-size="11" fill="#64748B" font-weight="500">K48-linked → proteasomal degradation</text>
+<text x="352" y="140">monoubiquitination</text><text x="352" y="156" font-size="11" fill="#64748B" font-weight="500">trafficking · signalling</text>
+<text x="262" y="440">SUMOylation</text><text x="262" y="456" font-size="11" fill="#64748B" font-weight="500">localisation · stability</text>
+</g>
+<text x="256" y="498" font-family="Inter,Arial,sans-serif" font-size="11" fill="#64748B" text-anchor="middle">isopeptide bond between modifier C-terminal Gly and substrate lysine ε-amine</text>
+</svg>
