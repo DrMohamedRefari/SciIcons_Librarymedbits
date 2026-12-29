@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-21 -10 42 20" width="42" height="20">
+<title>Magnetic stir bar</title>
+<desc>Sciicons Chemistry Labware Pack 2 (compatible with pack 1). Connectable: 1 unit = 1 mm, one stroke weight (1.6). Ground-glass joints follow standard taper 24/29 and 14/23. Each joint is a group id="joint-..." with data-joint (size), data-gender (female socket / male cone / barb), data-cx/data-cy (anchor: socket mouth or cone shoulder) and data-facing (opening direction, degrees clockwise from up). To connect, place a male anchor on a female anchor of the same size with opposite facing.</desc>
+<g id="stir-bar"><g id="body-outline"><rect x="-15" y="-4" width="30" height="8" rx="4" fill="#2F3B48" stroke="#2F3B48" stroke-width="3.2" stroke-linejoin="round"/></g><g id="body"><rect x="-15" y="-4" width="30" height="8" rx="4" fill="#FFFFFF"/></g><path d="M0 -4 V4" stroke="#2F3B48" stroke-width="1.2" opacity="0.5"/><path d="M-10 -1.5 H-4" stroke="#2F3B48" stroke-width="1.2" stroke-linecap="round" opacity="0.35"/><g id="joints"></g></g>
+</svg>

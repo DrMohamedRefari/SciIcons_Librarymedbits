@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56 -6 113 30" width="113" height="30">
+<title>Watch glass</title>
+<desc>Sciicons Chemistry Labware Pack 2 (compatible with pack 1). Connectable: 1 unit = 1 mm, one stroke weight (1.6). Ground-glass joints follow standard taper 24/29 and 14/23. Each joint is a group id="joint-..." with data-joint (size), data-gender (female socket / male cone / barb), data-cx/data-cy (anchor: socket mouth or cone shoulder) and data-facing (opening direction, degrees clockwise from up). To connect, place a male anchor on a female anchor of the same size with opposite facing.</desc>
+<g id="watch-glass"><g id="body-outline"><path d="M-50 0 Q0 26 50 0 Q51 4 47 5 Q0 30 -47 5 Q-51 4 -50 0 Z" fill="#2F3B48" stroke="#2F3B48" stroke-width="3.2" stroke-linejoin="round"/></g><g id="body"><path d="M-50 0 Q0 26 50 0 Q51 4 47 5 Q0 30 -47 5 Q-51 4 -50 0 Z" fill="#EEF5F9"/></g><path d="M-34 7 Q-16 14 0 15" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/><g id="joints"></g></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -8 34 134" width="34" height="134">
+<title>Test tube</title>
+<desc>Sciicons Chemistry Labware pack. Connectable: 1 unit = 1 mm, one stroke weight (1.6). Ground-glass joints follow standard taper 24/29 and 14/23. Each joint is a group id="joint-..." with data-joint (size), data-gender (female socket / male cone / barb), data-cx/data-cy (anchor: socket mouth or cone shoulder) and data-facing (opening direction, degrees clockwise from up). To connect, place a male anchor on a female anchor of the same size with opposite facing.</desc>
+<g id="test-tube"><g id="body-outline"><path d="M-8 0 L-8 112 A8 8 0 0 0 8 112 L8 0 Z" fill="#2F3B48" stroke="#2F3B48" stroke-width="3.2" stroke-linejoin="round"/></g><g id="body"><path d="M-8 0 L-8 112 A8 8 0 0 0 8 112 L8 0 Z" fill="#EEF5F9"/></g><path id="liquid" d="M-6.4 80 V112 A6.4 6.4 0 0 0 6.4 112 V80 Z" fill="#CDE7EF"/><rect id="lip" x="-10.5" y="-2" width="21" height="4" rx="1.5" fill="#EEF5F9" stroke="#2F3B48" stroke-width="1.6"/><path d="M-3.5 10 V105" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/><g id="joints"></g></g>
+</svg>
