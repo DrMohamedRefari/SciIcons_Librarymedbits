@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Antigen: globular protein antigen with several surface epitopes (antigenic determinants) highlighted, recognised by antibodies and T-cell receptors</title>
+<defs>
+<radialGradient id="g" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stop-color="#FDF0CF"/><stop offset="1" stop-color="#F2BE57"/></radialGradient>
+<radialGradient id="e1" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#F6A693"/><stop offset="1" stop-color="#DC5B44"/></radialGradient>
+<radialGradient id="e2" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#A9CBF2"/><stop offset="1" stop-color="#4E86CF"/></radialGradient>
+<radialGradient id="e3" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#B9E6C3"/><stop offset="1" stop-color="#3E9D63"/></radialGradient>
+</defs>
+<path d="M256 74c52-6 92 22 118 54 40 4 72 44 62 92 26 34 22 92-20 118-6 46-52 80-102 72-30 30-86 34-120 6-50 10-102-22-108-74-38-26-46-82-14-116-6-52 34-96 86-98 26-34 58-52 98-54z" fill="url(#g)" stroke="#334155" stroke-width="3.5"/>
+<g stroke="#334155" stroke-width="3">
+<path d="M190 104c22-14 52-8 62 14 8 20-6 42-30 44-28 4-50-36-32-58z" fill="url(#e1)"/>
+<path d="M376 196c22-4 42 14 40 36-2 24-28 36-48 24-20-12-20-54 8-60z" fill="url(#e2)"/>
+<path d="M132 300c16-18 48-14 56 8 8 22-10 44-34 42-24-2-38-32-22-50z" fill="url(#e3)"/>
+<path d="M300 352c20-10 46 2 50 24 2 22-20 38-42 30-22-6-30-44-8-54z" fill="url(#e1)"/>
+<path d="M96 188c14-12 38-6 42 12 4 18-12 32-30 28-18-2-26-28-12-40z" fill="url(#e2)"/>
+</g>
+<g fill="none" stroke="#B8862A" stroke-width="2" stroke-linecap="round" opacity="0.6">
+<path d="M220 220c30-20 60 0 80-16"/><path d="M200 260c40 10 70-10 110 6"/><path d="M230 300c30 6 50-10 70 0"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600" fill="#334155">
+<text x="256" y="476" text-anchor="middle">epitopes on the antigen surface</text>
+</g>
+</svg>

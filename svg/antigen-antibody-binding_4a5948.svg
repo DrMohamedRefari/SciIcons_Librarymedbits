@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Antigen–antibody binding: Y-shaped IgG antibody with two heavy chains and two light chains, hinge disulfide bonds, Fab arms whose tips bind matching epitopes on two antigens, and an Fc stem</title>
+<defs><radialGradient id="ag" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FCE3A6"/><stop offset="1" stop-color="#F0B94C"/></radialGradient></defs>
+<!-- antigens -->
+<g stroke="#334155" stroke-width="3" stroke-linejoin="round">
+<path d="M58 118c-18-30 14-62 44-50 22-24 62-8 58 24 26 10 22 50-6 56-4 30-46 38-62 14-30 8-52-20-34-44z" fill="url(#ag)"/>
+<path d="M454 118c18-30-14-62-44-50-22-24-62-8-58 24-26 10-22 50 6 56 4 30 46 38 62 14 30 8 52-20 34-44z" fill="url(#ag)"/>
+<path d="M132 150c12-6 26 0 30 12l-20 16c-12-4-18-20-10-28z" fill="#E7684F"/>
+<path d="M380 150c-12-6-26 0-30 12l20 16c12-4 18-20 10-28z" fill="#E7684F"/>
+</g>
+<!-- heavy chains: outline then fill -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240 470V300L158 178" stroke="#334155" stroke-width="32"/>
+<path d="M272 470V300L354 178" stroke="#334155" stroke-width="32"/>
+<path d="M240 470V300L158 178" stroke="#7FAFE6" stroke-width="26"/>
+<path d="M272 470V300L354 178" stroke="#7FAFE6" stroke-width="26"/>
+<!-- light chains along the outside of each Fab arm -->
+<path d="M184 262L136 190" stroke="#334155" stroke-width="28"/>
+<path d="M328 262L376 190" stroke="#334155" stroke-width="28"/>
+<path d="M184 262L136 190" stroke="#B9A2EC" stroke-width="22"/>
+<path d="M328 262L376 190" stroke="#B9A2EC" stroke-width="22"/>
+</g>
+<!-- variable-domain tips (antigen-binding sites) -->
+<g fill="#E9E3FB" stroke="#6D4FB0" stroke-width="2" opacity="0.9"><circle cx="148" cy="178" r="10"/><circle cx="364" cy="178" r="10"/></g>
+<!-- disulfide bonds -->
+<g stroke="#C2410C" stroke-width="3.5" stroke-linecap="round"><path d="M243 318h26M243 332h26"/><path d="M174 242l14 8M338 250l14-8"/></g>
+<g font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#334155">
+<text x="300" y="470">Fc</text>
+<text x="96" y="276">Fab</text><text x="388" y="276">Fab</text>
+<text x="28" y="214" fill="#B45309">antigen</text><text x="484" y="214" text-anchor="end" fill="#B45309">antigen</text>
+<text x="256" y="44" text-anchor="middle" fill="#C2410C">epitope</text>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="12" fill="#64748B">
+<text x="292" y="400">heavy chain</text><text x="70" y="300">light chain</text><text x="292" y="330">hinge (S–S)</text>
+</g>
+<path d="M232 50l-82 104M280 50l82 104" stroke="#C2410C" stroke-width="1.5" fill="none"/>
+</svg>

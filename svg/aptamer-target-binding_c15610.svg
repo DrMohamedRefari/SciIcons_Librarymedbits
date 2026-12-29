@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Aptamer: single-stranded DNA or RNA oligonucleotide folded into a stem-loop (hairpin) structure that binds a specific target molecule with high affinity</title>
+<defs><radialGradient id="t" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FDE4D8"/><stop offset="1" stop-color="#EE8E6B"/></radialGradient></defs>
+<!-- backbone: 5' tail -> stem -> loop -> stem -> 3' tail -->
+<path d="M150 470 L210 420 L210 230 C210 150 160 120 175 70 C190 20 320 20 337 70 C352 120 302 150 302 230 L302 420 L362 470" fill="none" stroke="#6D4FB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- stem base pairs -->
+<g stroke-width="8" stroke-linecap="round">
+<path d="M216 400h80" stroke="#F2C14E"/><path d="M216 370h80" stroke="#5FB37A"/><path d="M216 340h80" stroke="#E7684F"/>
+<path d="M216 310h80" stroke="#6EA8E8"/><path d="M216 280h80" stroke="#5FB37A"/><path d="M216 250h80" stroke="#F2C14E"/>
+</g>
+<!-- unpaired loop bases -->
+<g fill="#C4B5FD" stroke="#6D4FB0" stroke-width="2.5">
+<circle cx="200" cy="168" r="9"/><circle cx="182" cy="122" r="9"/><circle cx="190" cy="78" r="9"/><circle cx="226" cy="46" r="9"/>
+<circle cx="286" cy="46" r="9"/><circle cx="322" cy="78" r="9"/><circle cx="330" cy="122" r="9"/><circle cx="312" cy="168" r="9"/>
+</g>
+<!-- target bound in pocket -->
+<path d="M256 82c26 0 44 18 42 40-2 24-22 38-42 38s-42-14-42-38c-2-22 16-40 42-40z" fill="url(#t)" stroke="#334155" stroke-width="3"/>
+<g stroke="#B45309" stroke-width="2" stroke-dasharray="3 4"><path d="M228 108l-26 6M284 108l26 6M256 158v14"/></g>
+<g font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#334155">
+<text x="256" y="128" text-anchor="middle" font-size="13">target</text>
+<text x="360" y="330">stem</text><text x="360" y="110">loop</text>
+<text x="128" y="494">5′</text><text x="372" y="494">3′</text>
+</g>
+<path d="M352 326h-40M352 106l-18 4" stroke="#64748B" stroke-width="1.5"/>
+</svg>
