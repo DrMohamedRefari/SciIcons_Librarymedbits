@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Neural stem cell (type B1 cell) of the adult subventricular zone: radial-glia-like astrocyte whose apical end contacts the lateral ventricle with a single primary cilium among ependymal cells, and whose long basal process ends on a blood vessel</title>
+<defs>
+<radialGradient id="b1" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#DCFCE7"/><stop offset="1" stop-color="#4ADE80"/></radialGradient>
+<linearGradient id="vent" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0F2FE"/><stop offset="1" stop-color="#BAE6FD"/></linearGradient>
+</defs>
+<!-- ventricle (CSF) -->
+<rect x="0" y="0" width="512" height="88" fill="url(#vent)"/>
+<text x="20" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#0369A1">lateral ventricle (CSF)</text>
+<!-- ependymal cells with motile cilia -->
+<g stroke="#334155" stroke-width="2.5">
+<rect x="20" y="88" width="96" height="56" rx="10" fill="#E9D5FF"/><rect x="128" y="88" width="88" height="56" rx="10" fill="#E9D5FF"/>
+<rect x="296" y="88" width="88" height="56" rx="10" fill="#E9D5FF"/><rect x="396" y="88" width="96" height="56" rx="10" fill="#E9D5FF"/>
+</g>
+<g stroke="#7C3AED" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M40 88c-2-12 4-20 0-30M56 88c-2-12 4-20 0-30M72 88c-2-12 4-20 0-30M88 88c-2-12 4-20 0-30M104 88c-2-12 4-20 0-30"/>
+<path d="M148 88c-2-12 4-20 0-30M164 88c-2-12 4-20 0-30M180 88c-2-12 4-20 0-30M196 88c-2-12 4-20 0-30"/>
+<path d="M316 88c-2-12 4-20 0-30M332 88c-2-12 4-20 0-30M348 88c-2-12 4-20 0-30M364 88c-2-12 4-20 0-30"/>
+<path d="M416 88c-2-12 4-20 0-30M432 88c-2-12 4-20 0-30M448 88c-2-12 4-20 0-30M464 88c-2-12 4-20 0-30M480 88c-2-12 4-20 0-30"/>
+</g>
+<!-- B1 cell: apical knob between ependymal cells (pinwheel centre), soma in SVZ, long basal process to vessel -->
+<path d="M232 88 C 232 120 228 160 222 190 C 196 196 186 232 200 258 C 212 280 244 286 264 270 C 284 254 286 222 270 200 C 268 180 274 140 278 88 Z" fill="url(#b1)" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<path d="M248 280 C 250 330 258 370 290 402" fill="none" stroke="#334155" stroke-width="13" stroke-linecap="round"/>
+<path d="M248 280 C 250 330 258 370 290 402" fill="none" stroke="#4ADE80" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="238" cy="236" rx="22" ry="20" fill="#166534" stroke="#334155" stroke-width="2"/>
+<!-- single primary cilium -->
+<path d="M255 88 C 252 70 262 58 256 40" fill="none" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+<!-- blood vessel with endfoot -->
+<g stroke="#334155" stroke-width="3">
+<path d="M200 470 C 260 420 360 410 470 430 L 470 470 C 370 452 270 462 220 500 Z" fill="#FCA5A5"/>
+<path d="M276 404 C 290 396 316 398 326 412 C 312 420 290 420 276 404 Z" fill="#4ADE80"/>
+</g>
+<g fill="#DC2626"><circle cx="300" cy="452" r="6"/><circle cx="340" cy="446" r="6"/><circle cx="380" cy="446" r="6"/><circle cx="420" cy="448" r="6"/></g>
+<!-- SVZ label + daughter cells (C and A cells) -->
+<g stroke="#334155" stroke-width="2.5">
+<circle cx="112" cy="250" r="22" fill="#FDE68A"/><ellipse cx="380" cy="248" rx="30" ry="16" fill="#FDBA74"/><ellipse cx="430" cy="290" rx="30" ry="16" fill="#FDBA74"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" fill="#334155">
+<text x="264" y="52" fill="#DC2626">primary cilium</text>
+<text x="14" y="168" font-size="12" fill="#6D28D9">ependymal cells</text>
+<text x="292" y="196">B1 cell</text><text x="292" y="212" font-size="11" fill="#64748B" font-weight="500">(neural stem cell)</text>
+<text x="70" y="290" font-size="12">C cell</text><text x="368" y="330" font-size="12">A cells (neuroblasts)</text>
+<text x="300" y="386" font-size="12">basal endfoot</text>
+<text x="20" y="400" font-size="12" fill="#64748B">subventricular zone</text>
+<text x="300" y="498" fill="#B91C1C">blood vessel</text>
+</g>
+</svg>

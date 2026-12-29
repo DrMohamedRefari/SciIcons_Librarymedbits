@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 24 110" width="24" height="110">
+<title>Melting point capillary</title>
+<desc>Sciicons Chemistry Pack 3 (compatible with Chemistry Labware packs 1 and 2). Connectable: 1 unit = 1 mm, one stroke weight (1.6). Ground-glass joints follow standard taper 24/29 and 14/23. Each joint is a group id="joint-..." with data-joint (size), data-gender (female socket / male cone / barb), data-cx/data-cy (anchor: socket mouth or cone shoulder) and data-facing (opening direction, degrees clockwise from up). To connect, place a male anchor on a female anchor of the same size with opposite facing.</desc>
+<g id="melting-point-capillary"><g id="body-outline"><path d="M-2 0 L-2 88 A2 2 0 0 0 2 88 L2 0 Z" fill="#2F3B48" stroke="#2F3B48" stroke-width="3.2" stroke-linejoin="round"/></g><g id="body"><path d="M-2 0 L-2 88 A2 2 0 0 0 2 88 L2 0 Z" fill="#EEF5F9"/></g><path id="sample" d="M-0.9 80 V88 A0.9 0.9 0 0 0 0.9 88 V80 Z" fill="#FFFFFF" stroke="#2F3B48" stroke-width="0.8"/><g id="joints"></g></g>
+</svg>

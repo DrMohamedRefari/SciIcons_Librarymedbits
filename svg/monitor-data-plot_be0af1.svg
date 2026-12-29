@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Computer monitor showing a data plot: line graph with two series on a flat-screen display</title>
+<defs>
+<linearGradient id="monitor-data-plot-dark" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#64748B"/><stop offset="1" stop-color="#334155"/></linearGradient>
+<linearGradient id="monitor-data-plot-scr" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#0F172A"/></linearGradient>
+<linearGradient id="monitor-data-plot-steel" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#E2E8F0"/><stop offset="1" stop-color="#94A3B8"/></linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M226.6 360L218.2 416.0H293.8L285.4 360Z" fill="url(#monitor-data-plot-steel)" stroke="#334155" stroke-width="3"/><rect x="163.6" y="413.2" width="184.8" height="19.6" rx="9.8" fill="url(#monitor-data-plot-steel)" stroke="#334155" stroke-width="3"/><rect x="46" y="80" width="420" height="280" rx="10" fill="url(#monitor-data-plot-dark)" stroke="#334155" stroke-width="3.5"/><rect x="64.9" y="98.9" width="382.2" height="242.2" rx="4" fill="url(#monitor-data-plot-scr)" stroke="#334155" stroke-width="3"/><path d="M110.8 128.0V307.2H401.2" fill="none" stroke="#94A3B8" stroke-width="2.5"/><path d="M110.8 262.4 L154.3 235.5 L197.9 246.3 L241.5 196.1 L285.0 208.6 L328.6 163.8 L372.2 174.6 L401.2 145.9" fill="none" stroke="#38BDF8" stroke-width="6.4"/><path d="M110.8 289.3 L168.9 274.9 L227.0 267.8 L285.0 246.3 L343.1 239.1 L401.2 217.6" fill="none" stroke="#F2C14E" stroke-width="6.4"/>
+</g>
+</svg>
